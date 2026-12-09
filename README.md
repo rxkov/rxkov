@@ -12,7 +12,7 @@ Security research · OSINT · agentic systems
 
 ### About
 
-10+ years shipping code across APIs, real-time systems, AI agents, embedded, OSINT pipelines and tooling. Started in .NET/C#, moved through React/Node.js, now mostly TypeScript.
+10+ years shipping code across APIs, real-time systems, AI agents, embedded, OSINT pipelines and tooling. Started in .NET/C#, moved through React/Node.js, now mostly TypeScript and Python.
 
 ### Focus
 
@@ -22,7 +22,7 @@ Security research · OSINT · agentic systems
 
 ### Stack
 
-`TypeScript` `Python` `Rust` `C/C++` `C#` `Bun` `Node` `React` `Next.js` `Hono` `Postgres` `Mongo` `Redis` `Docker` `Linux`
+`TypeScript` `Python` `Bun` `Node.js` `React` `Next.js` `Hono` `Postgres` `MongoDB` `Redis` `Docker` `Linux`
 
 ### Projects
 
