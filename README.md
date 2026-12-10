@@ -24,8 +24,3 @@ Security research · OSINT · agentic systems
 
 `TypeScript` `Python` `Bun` `Node.js` `React` `Next.js` `Hono` `Postgres` `MongoDB` `Redis` `Docker` `Linux`
 
-### Projects
-
-[rxkov](https://github.com/rxkov) · [mago](https://github.com/rxkov/mago) · [mago-intel](https://github.com/rxkov/mago-intel) · [tesseract](https://github.com/rxkov/tesseract) · [spy](https://github.com/rxkov/spy)
-
-[mago.team](https://mago.team) · [blog.mago.team](https://blog.mago.team) · `security.mago@gmail.com`
