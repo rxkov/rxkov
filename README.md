@@ -22,5 +22,5 @@ Security research · OSINT · agentic systems
 
 ### Stack
 
-`TypeScript` `Python` `Bun` `Node.js` `React` `Next.js` `Hono` `Postgres` `MongoDB` `Redis` `Docker` `Linux`
+`TypeScript` `Python` `Bun` `Node.js` `React` `Next.js` `Nest`, `.net` `Postgres` `MongoDB` `Redis` `Docker` `Linux`
 
